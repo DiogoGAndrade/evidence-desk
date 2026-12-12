@@ -12,10 +12,11 @@ import re
 import shutil
 import stat
 import sys
+from pathlib import Path
 
 from evidence_desk.config import ROOT
 
-DEST = ROOT / "dist" / "public-snapshot"
+DEST = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "dist" / "public-snapshot"
 
 ALLOW = [
     "LICENSE",
@@ -40,6 +41,7 @@ ALLOW = [
     "data/models_manifest.json",
     "docs/architecture.md",
     "docs/data_provenance.md",
+    "docs/hosting.md",
     "docs/evaluation_protocol.md",
     "docs/security.md",
     "docs/images/*.png",
@@ -57,7 +59,8 @@ ALLOW = [
 # Patterns that must not appear in any published file. (name, regex)
 FORBIDDEN = [
     ("personal path", re.compile(r"[A-Za-z]:[\\/]+Users[\\/]|/Users/[a-z]|AppData|Desktop[\\/]")),
-    ("user name", re.compile(r"dcsga", re.I)),
+    # The published demo host name contains the account name by design; only that host is allowed.
+    ("user name", re.compile(r"dcsga(?!ndrade\.workers\.dev)", re.I)),
     ("email address", re.compile(r"[\w.+-]+@(?!users\.noreply\.github\.com)[\w-]+\.[\w.-]+")),
     ("GitHub token", re.compile(r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}")),
     ("cloud key", re.compile(r"AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{30,}|sk-[A-Za-z0-9]{32,}")),
@@ -96,7 +99,7 @@ def main() -> int:
         target = DEST / path.relative_to(ROOT)
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(path, target)
-    print(f"copied {len(files)} files to {DEST.relative_to(ROOT)}")
+    print(f"copied {len(files)} files to {DEST}")
 
     problems = []
     for path in sorted(DEST.rglob("*")):

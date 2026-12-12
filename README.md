@@ -2,6 +2,8 @@
 
 **Answers that quote the Python documentation, or say that they cannot.**
 
+**Live demo: <https://evidence-desk.dcsgandrade.workers.dev>**, a recorded-question explorer. It is a recording of this system's output, not a live backend, and it runs no model. See [docs/hosting.md](docs/hosting.md).
+
 Evidence Desk is a local question-answering system over two pinned versions of the official Python
 documentation (3.11.18 and 3.13.18). For each question it retrieves passages, checks whether the
 question's premises and the evidence hold up, and then either quotes the sentences that answer it,
@@ -36,7 +38,7 @@ so and keeps working. See [the optional model](#the-optional-local-model).
 
 ## Try it without installing anything
 
-The `site/` directory is a static demonstration. It is a **recording, not a running system**: it
+The [live demo](https://evidence-desk.dcsgandrade.workers.dev) serves the `site/` directory as a static demonstration. It is a **recording, not a running system**: it
 shows 47 representative questions with their retrieved passages, the four retrieval modes side by
 side, the checks that ran, what earlier settings did with the same question, and the benchmark
 results. Several questions are included because the system gets them wrong. Serve it with any
