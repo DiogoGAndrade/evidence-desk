@@ -1,0 +1,22 @@
+{
+  "name": "python-docs",
+  "repository": "https://github.com/python/cpython",
+  "licence": "PSF License Version 2 (documentation text); code examples additionally under Zero-Clause BSD",
+  "licence_url": "https://docs.python.org/3/license.html",
+  "licence_files": ["Doc/license.rst", "Doc/copyright.rst", "LICENSE"],
+  "versions": {
+    "3.11": {"tag": "v3.11.18", "commit": "26badd80b6dc7786cd8fb63c3608a31f04754219"},
+    "3.13": {"tag": "v3.13.18", "commit": "0d4bd512fc429e3d4eacdd113c975e161f21644d"}
+  },
+  "documents": [
+    "library/functools", "library/itertools", "library/collections", "library/pathlib",
+    "library/os.path", "library/contextlib", "library/dataclasses", "library/enum",
+    "library/typing", "library/logging", "library/subprocess", "library/json", "library/csv",
+    "library/re", "library/sqlite3", "library/asyncio-task", "library/concurrent.futures",
+    "library/heapq", "library/bisect", "library/random", "library/statistics", "library/shutil",
+    "library/tomllib", "library/datetime", "library/argparse", "library/venv",
+    "tutorial/controlflow", "tutorial/datastructures", "tutorial/modules", "tutorial/errors",
+    "tutorial/classes", "tutorial/venv",
+    "howto/sorting", "howto/logging", "howto/descriptor", "howto/functional"
+  ]
+}

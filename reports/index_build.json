@@ -1,0 +1,78 @@
+{
+ "section/3.11": {
+  "chunks": 1969,
+  "documents": 36,
+  "duplicates_removed": 0,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "embedded": 1969,
+  "corpus_fingerprint": "05de771272956d4e",
+  "lexical_build_seconds": 7.275,
+  "dense_build_seconds": 237.759,
+  "lexical_bytes": 2560000,
+  "vector_bytes": 3024512,
+  "chunk_bytes": 2147524,
+  "change": {
+   "added": 1969,
+   "removed": 0,
+   "unchanged": 0
+  },
+  "total_seconds": 248.16
+ },
+ "section/3.13": {
+  "chunks": 2127,
+  "documents": 36,
+  "duplicates_removed": 0,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "embedded": 1135,
+  "corpus_fingerprint": "b9ef5eb9095fecfb",
+  "lexical_build_seconds": 2.807,
+  "dense_build_seconds": 118.006,
+  "lexical_bytes": 2818048,
+  "vector_bytes": 3267200,
+  "chunk_bytes": 2336229,
+  "change": {
+   "added": 2127,
+   "removed": 0,
+   "unchanged": 0
+  },
+  "total_seconds": 121.72
+ },
+ "window/3.11": {
+  "chunks": 1335,
+  "documents": 36,
+  "duplicates_removed": 0,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "embedded": 1306,
+  "corpus_fingerprint": "07db477902fcbd88",
+  "lexical_build_seconds": 0.314,
+  "dense_build_seconds": 291.445,
+  "lexical_bytes": 2785280,
+  "vector_bytes": 2050688,
+  "chunk_bytes": 2083861,
+  "change": {
+   "added": 1335,
+   "removed": 0,
+   "unchanged": 0
+  },
+  "total_seconds": 292.91
+ },
+ "window/3.13": {
+  "chunks": 1454,
+  "documents": 36,
+  "duplicates_removed": 0,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "embedded": 1103,
+  "corpus_fingerprint": "09a324a4748a2fa0",
+  "lexical_build_seconds": 0.193,
+  "dense_build_seconds": 234.094,
+  "lexical_bytes": 3051520,
+  "vector_bytes": 2233472,
+  "chunk_bytes": 2274861,
+  "change": {
+   "added": 1454,
+   "removed": 0,
+   "unchanged": 0
+  },
+  "total_seconds": 234.77
+ }
+}

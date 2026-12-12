@@ -1,0 +1,1114 @@
+{
+ "section/lexical": {
+  "questions": 51,
+  "mrr": 0.7038,
+  "recall@1": 0.5784,
+  "recall@3": 0.7451,
+  "recall@5": 0.8137,
+  "recall@10": 0.902,
+  "latency_ms_mean": 1.2,
+  "latency_ms_p95": 3.9,
+  "by_category": {
+   "api_usage": {
+    "n": 9,
+    "recall@5": 0.5556,
+    "mrr": 0.4038
+   },
+   "conceptual": {
+    "n": 8,
+    "recall@5": 1.0,
+    "mrr": 0.8542
+   },
+   "direct": {
+    "n": 10,
+    "recall@5": 1.0,
+    "mrr": 0.95
+   },
+   "identifier": {
+    "n": 7,
+    "recall@5": 1.0,
+    "mrr": 0.6548
+   },
+   "multi_section": {
+    "n": 5,
+    "recall@5": 0.9,
+    "mrr": 0.84
+   },
+   "paraphrase": {
+    "n": 8,
+    "recall@5": 0.375,
+    "mrr": 0.3929
+   },
+   "version": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "test-021",
+    "recall@5": 0.0,
+    "top": [
+     "library/contextlib#using-a-context-manager-as-a-function-decorator",
+     "library/contextlib#using-a-context-manager-as-a-function-decorator",
+     "library/contextlib#contextlib.ExitStack.push"
+    ]
+   },
+   {
+    "id": "test-023",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#",
+     "library/re#regular-expression-syntax",
+     "library/re#regular-expression-syntax"
+    ]
+   },
+   {
+    "id": "test-026",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/venv#creating-virtual-environments",
+     "library/venv#venv.EnvBuilder.create",
+     "library/venv#creating-virtual-environments"
+    ]
+   },
+   {
+    "id": "test-027",
+    "recall@5": 0.0,
+    "top": [
+     "library/concurrent.futures#concurrent.futures.wait",
+     "library/concurrent.futures#concurrent.futures.Future.add_done_callback",
+     "library/concurrent.futures#concurrent.futures.process.BrokenProcessPool"
+    ]
+   },
+   {
+    "id": "test-029",
+    "recall@5": 0.5,
+    "top": [
+     "library/re#search-vs-match",
+     "library/re#re.Pattern.search",
+     "library/re#search-vs-match"
+    ]
+   },
+   {
+    "id": "test-041",
+    "recall@5": 0.0,
+    "top": [
+     "library/asyncio-task#asyncio.Task.uncancel",
+     "tutorial/errors#handling-exceptions",
+     "library/contextlib#contextlib.closing"
+    ]
+   },
+   {
+    "id": "test-042",
+    "recall@5": 0.0,
+    "top": [
+     "library/collections#collections.deque.remove",
+     "library/re#regular-expression-syntax",
+     "tutorial/datastructures#list.remove"
+    ]
+   },
+   {
+    "id": "test-045",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/modules#more-on-modules",
+     "howto/logging#logging-to-a-file",
+     "tutorial/modules#standard-modules"
+    ]
+   },
+   {
+    "id": "test-046",
+    "recall@5": 0.0,
+    "top": [
+     "howto/sorting#decorate-sort-undecorate",
+     "library/collections#namedtuple-factory-function-for-tuples-with-named-fields",
+     "library/collections#defaultdict-examples"
+    ]
+   },
+   {
+    "id": "test-047",
+    "recall@5": 0.0,
+    "top": [
+     "library/argparse#arguments-containing",
+     "library/sqlite3#sqlite3.Connection.create_function",
+     "library/sqlite3#sqlite3.Connection.create_window_function"
+    ]
+   }
+  ]
+ },
+ "section/dense": {
+  "questions": 51,
+  "mrr": 0.6975,
+  "recall@1": 0.6078,
+  "recall@3": 0.7157,
+  "recall@5": 0.7647,
+  "recall@10": 0.902,
+  "latency_ms_mean": 8.8,
+  "latency_ms_p95": 10.7,
+  "by_category": {
+   "api_usage": {
+    "n": 9,
+    "recall@5": 0.3333,
+    "mrr": 0.2356
+   },
+   "conceptual": {
+    "n": 8,
+    "recall@5": 0.875,
+    "mrr": 0.8906
+   },
+   "direct": {
+    "n": 10,
+    "recall@5": 1.0,
+    "mrr": 0.9
+   },
+   "identifier": {
+    "n": 7,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   },
+   "multi_section": {
+    "n": 5,
+    "recall@5": 0.8,
+    "mrr": 0.7333
+   },
+   "paraphrase": {
+    "n": 8,
+    "recall@5": 0.5,
+    "mrr": 0.3323
+   },
+   "version": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "test-016",
+    "recall@5": 0.0,
+    "top": [
+     "howto/functional#passing-values-into-a-generator",
+     "howto/functional#generators",
+     "howto/functional#generators"
+    ]
+   },
+   {
+    "id": "test-019",
+    "recall@5": 0.0,
+    "top": [
+     "library/itertools#itertools-recipes",
+     "library/itertools#itertools-recipes",
+     "library/itertools#"
+    ]
+   },
+   {
+    "id": "test-020",
+    "recall@5": 0.0,
+    "top": [
+     "library/asyncio-task#asyncio.to_thread",
+     "library/asyncio-task#asyncio.to_thread",
+     "library/asyncio-task#asyncio.sleep"
+    ]
+   },
+   {
+    "id": "test-021",
+    "recall@5": 0.0,
+    "top": [
+     "library/contextlib#contextlib.contextmanager",
+     "library/contextlib#using-a-context-manager-as-a-function-decorator",
+     "library/contextlib#contextlib.asynccontextmanager"
+    ]
+   },
+   {
+    "id": "test-023",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#raw-string-notation",
+     "library/re#regular-expression-syntax",
+     "library/re#"
+    ]
+   },
+   {
+    "id": "test-025",
+    "recall@5": 0.0,
+    "top": [
+     "library/venv#venv.EnvBuilder.ensure_directories",
+     "library/subprocess#subprocess.Popen",
+     "library/pathlib#pathlib.PurePath.root"
+    ]
+   },
+   {
+    "id": "test-026",
+    "recall@5": 0.0,
+    "top": [
+     "library/venv#how-venvs-work",
+     "tutorial/venv#creating-virtual-environments",
+     "library/venv#an-example-of-extending-envbuilder"
+    ]
+   },
+   {
+    "id": "test-029",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#re.Match.re",
+     "library/re#search-vs-match",
+     "library/re#search-vs-match"
+    ]
+   },
+   {
+    "id": "test-041",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions"
+    ]
+   },
+   {
+    "id": "test-042",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/modules#the-dir-function",
+     "library/shutil#shutil.unpack_archive",
+     "library/shutil#rmtree-example"
+    ]
+   },
+   {
+    "id": "test-045",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/modules#more-on-modules",
+     "tutorial/modules#standard-modules",
+     "tutorial/modules#more-on-modules"
+    ]
+   },
+   {
+    "id": "test-046",
+    "recall@5": 0.0,
+    "top": [
+     "howto/sorting#",
+     "howto/sorting#sort-stability-and-complex-sorts",
+     "howto/sorting#decorate-sort-undecorate"
+    ]
+   }
+  ]
+ },
+ "section/hybrid": {
+  "questions": 51,
+  "mrr": 0.7706,
+  "recall@1": 0.6765,
+  "recall@3": 0.7941,
+  "recall@5": 0.8431,
+  "recall@10": 0.9412,
+  "latency_ms_mean": 16.5,
+  "latency_ms_p95": 62.9,
+  "by_category": {
+   "api_usage": {
+    "n": 9,
+    "recall@5": 0.6667,
+    "mrr": 0.4111
+   },
+   "conceptual": {
+    "n": 8,
+    "recall@5": 1.0,
+    "mrr": 0.9167
+   },
+   "direct": {
+    "n": 10,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   },
+   "identifier": {
+    "n": 7,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   },
+   "multi_section": {
+    "n": 5,
+    "recall@5": 0.8,
+    "mrr": 0.8286
+   },
+   "paraphrase": {
+    "n": 8,
+    "recall@5": 0.5,
+    "mrr": 0.3906
+   },
+   "version": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "test-019",
+    "recall@5": 0.0,
+    "top": [
+     "library/itertools#itertools.combinations",
+     "library/itertools#itertools-recipes",
+     "library/itertools#itertools.combinations_with_replacement"
+    ]
+   },
+   {
+    "id": "test-021",
+    "recall@5": 0.0,
+    "top": [
+     "library/contextlib#using-a-context-manager-as-a-function-decorator",
+     "library/contextlib#contextlib.asynccontextmanager",
+     "library/contextlib#contextlib.contextmanager"
+    ]
+   },
+   {
+    "id": "test-023",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#",
+     "library/re#regular-expression-syntax",
+     "library/re#raw-string-notation"
+    ]
+   },
+   {
+    "id": "test-029",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#search-vs-match",
+     "library/re#re.Match.re",
+     "library/re#search-vs-match"
+    ]
+   },
+   {
+    "id": "test-041",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions"
+    ]
+   },
+   {
+    "id": "test-042",
+    "recall@5": 0.0,
+    "top": [
+     "library/shutil#rmtree-example",
+     "library/pathlib#pathlib.Path.walk",
+     "library/pathlib#pathlib.Path.unlink"
+    ]
+   },
+   {
+    "id": "test-045",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/modules#more-on-modules",
+     "tutorial/modules#standard-modules",
+     "tutorial/modules#standard-modules"
+    ]
+   },
+   {
+    "id": "test-046",
+    "recall@5": 0.0,
+    "top": [
+     "howto/sorting#decorate-sort-undecorate",
+     "howto/sorting#",
+     "tutorial/datastructures#list.sort"
+    ]
+   }
+  ]
+ },
+ "section/hybrid_rerank": {
+  "questions": 51,
+  "mrr": 0.8051,
+  "recall@1": 0.6961,
+  "recall@3": 0.8529,
+  "recall@5": 0.8922,
+  "recall@10": 0.9118,
+  "latency_ms_mean": 1137.4,
+  "latency_ms_p95": 1593.7,
+  "by_category": {
+   "api_usage": {
+    "n": 9,
+    "recall@5": 0.8889,
+    "mrr": 0.6362
+   },
+   "conceptual": {
+    "n": 8,
+    "recall@5": 1.0,
+    "mrr": 0.875
+   },
+   "direct": {
+    "n": 10,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   },
+   "identifier": {
+    "n": 7,
+    "recall@5": 1.0,
+    "mrr": 0.9048
+   },
+   "multi_section": {
+    "n": 5,
+    "recall@5": 0.9,
+    "mrr": 0.9
+   },
+   "paraphrase": {
+    "n": 8,
+    "recall@5": 0.5,
+    "mrr": 0.4375
+   },
+   "version": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "test-023",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#",
+     "library/re#regular-expression-syntax",
+     "library/re#regular-expression-syntax"
+    ]
+   },
+   {
+    "id": "test-028",
+    "recall@5": 0.5,
+    "top": [
+     "library/shutil#shutil.copy2",
+     "library/shutil#",
+     "library/shutil#platform-dependent-efficient-copy-operations"
+    ]
+   },
+   {
+    "id": "test-041",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions"
+    ]
+   },
+   {
+    "id": "test-042",
+    "recall@5": 0.0,
+    "top": [
+     "library/shutil#rmtree-example",
+     "tutorial/datastructures#the-del-statement",
+     "tutorial/datastructures#list.remove"
+    ]
+   },
+   {
+    "id": "test-045",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/modules#more-on-modules",
+     "tutorial/modules#standard-modules",
+     "tutorial/modules#more-on-modules"
+    ]
+   },
+   {
+    "id": "test-046",
+    "recall@5": 0.0,
+    "top": [
+     "howto/sorting#sorting-basics",
+     "tutorial/datastructures#looping-techniques",
+     "tutorial/datastructures#list.sort"
+    ]
+   }
+  ]
+ },
+ "window/lexical": {
+  "questions": 51,
+  "mrr": 0.7008,
+  "recall@1": 0.5784,
+  "recall@3": 0.7549,
+  "recall@5": 0.8235,
+  "recall@10": 0.8824,
+  "latency_ms_mean": 1.8,
+  "latency_ms_p95": 4.7,
+  "by_category": {
+   "api_usage": {
+    "n": 9,
+    "recall@5": 0.6667,
+    "mrr": 0.5093
+   },
+   "conceptual": {
+    "n": 8,
+    "recall@5": 1.0,
+    "mrr": 0.6917
+   },
+   "direct": {
+    "n": 10,
+    "recall@5": 1.0,
+    "mrr": 0.8833
+   },
+   "identifier": {
+    "n": 7,
+    "recall@5": 0.8571,
+    "mrr": 0.7619
+   },
+   "multi_section": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.8667
+   },
+   "paraphrase": {
+    "n": 8,
+    "recall@5": 0.375,
+    "mrr": 0.3906
+   },
+   "version": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "test-020",
+    "recall@5": 0.0,
+    "top": [
+     "library/asyncio-task#asyncio.to_thread",
+     "library/asyncio-task#asyncio.run_coroutine_threadsafe",
+     "library/asyncio-task#asyncio.sleep"
+    ]
+   },
+   {
+    "id": "test-023",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#regular-expression-syntax",
+     "library/re#",
+     "library/re#regular-expression-syntax"
+    ]
+   },
+   {
+    "id": "test-027",
+    "recall@5": 0.0,
+    "top": [
+     "library/concurrent.futures#concurrent.futures.Future.set_running_or_notify_cancel",
+     "library/concurrent.futures#concurrent.futures.wait",
+     "library/concurrent.futures#concurrent.futures.process.BrokenProcessPool"
+    ]
+   },
+   {
+    "id": "test-039",
+    "recall@5": 0.0,
+    "top": [
+     "library/contextlib#replacing-any-use-of-try-finally-and-flag-variables",
+     "library/contextlib#contextlib.ExitStack.close",
+     "library/contextlib#contextlib.ExitStack.callback"
+    ]
+   },
+   {
+    "id": "test-041",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/errors#handling-exceptions",
+     "library/contextlib#contextlib.contextmanager",
+     "tutorial/errors#handling-exceptions"
+    ]
+   },
+   {
+    "id": "test-042",
+    "recall@5": 0.0,
+    "top": [
+     "library/shutil#rmtree-example",
+     "library/pathlib#pathlib.Path.walk",
+     "library/venv#an-example-of-extending-envbuilder"
+    ]
+   },
+   {
+    "id": "test-045",
+    "recall@5": 0.0,
+    "top": [
+     "howto/logging#logging-to-a-file",
+     "tutorial/modules#the-dir-function",
+     "tutorial/modules#more-on-modules"
+    ]
+   },
+   {
+    "id": "test-046",
+    "recall@5": 0.0,
+    "top": [
+     "library/collections#defaultdict-examples",
+     "library/collections#namedtuple-factory-function-for-tuples-with-named-fields",
+     "howto/sorting#decorate-sort-undecorate"
+    ]
+   },
+   {
+    "id": "test-047",
+    "recall@5": 0.0,
+    "top": [
+     "library/sqlite3#sqlite3.Connection.create_window_function",
+     "library/sqlite3#sqlite3.Connection.create_function",
+     "library/argparse#arguments-containing"
+    ]
+   }
+  ]
+ },
+ "window/dense": {
+  "questions": 51,
+  "mrr": 0.6216,
+  "recall@1": 0.5196,
+  "recall@3": 0.6471,
+  "recall@5": 0.6961,
+  "recall@10": 0.7647,
+  "latency_ms_mean": 8.9,
+  "latency_ms_p95": 11.2,
+  "by_category": {
+   "api_usage": {
+    "n": 9,
+    "recall@5": 0.4444,
+    "mrr": 0.3241
+   },
+   "conceptual": {
+    "n": 8,
+    "recall@5": 0.75,
+    "mrr": 0.7679
+   },
+   "direct": {
+    "n": 10,
+    "recall@5": 0.8,
+    "mrr": 0.6644
+   },
+   "identifier": {
+    "n": 7,
+    "recall@5": 0.7143,
+    "mrr": 0.6429
+   },
+   "multi_section": {
+    "n": 5,
+    "recall@5": 0.9,
+    "mrr": 0.9
+   },
+   "paraphrase": {
+    "n": 8,
+    "recall@5": 0.5,
+    "mrr": 0.375
+   },
+   "version": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "test-006",
+    "recall@5": 0.0,
+    "top": [
+     "library/statistics#statistics.geometric_mean",
+     "library/statistics#statistics.variance",
+     "library/statistics#statistics.kde"
+    ]
+   },
+   {
+    "id": "test-009",
+    "recall@5": 0.0,
+    "top": [
+     "howto/functional#formal-provability",
+     "tutorial/venv#introduction",
+     "library/itertools#itertools-recipes"
+    ]
+   },
+   {
+    "id": "test-016",
+    "recall@5": 0.0,
+    "top": [
+     "howto/functional#passing-values-into-a-generator",
+     "howto/functional#generators",
+     "howto/functional#generators"
+    ]
+   },
+   {
+    "id": "test-018",
+    "recall@5": 0.0,
+    "top": [
+     "library/venv#how-venvs-work",
+     "library/venv#how-venvs-work",
+     "library/venv#an-example-of-extending-envbuilder"
+    ]
+   },
+   {
+    "id": "test-019",
+    "recall@5": 0.0,
+    "top": [
+     "library/itertools#itertools-recipes",
+     "howto/functional#combinatoric-functions",
+     "tutorial/datastructures#tuples-and-sequences"
+    ]
+   },
+   {
+    "id": "test-020",
+    "recall@5": 0.0,
+    "top": [
+     "library/asyncio-task#asyncio.to_thread",
+     "library/asyncio-task#asyncio.shield",
+     "library/asyncio-task#asyncio.run_coroutine_threadsafe"
+    ]
+   },
+   {
+    "id": "test-022",
+    "recall@5": 0.0,
+    "top": [
+     "library/argparse#argparse.ArgumentParser.print_help",
+     "library/argparse#add-help",
+     "library/argparse#help"
+    ]
+   },
+   {
+    "id": "test-023",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#writing-a-tokenizer",
+     "library/re#",
+     "library/re#regular-expression-syntax"
+    ]
+   },
+   {
+    "id": "test-025",
+    "recall@5": 0.0,
+    "top": [
+     "library/pathlib#pathlib.PurePath",
+     "library/pathlib#pathlib.PurePath.is_absolute",
+     "library/pathlib#operators"
+    ]
+   },
+   {
+    "id": "test-031",
+    "recall@5": 0.5,
+    "top": [
+     "library/asyncio-task#asyncio.gather",
+     "library/asyncio-task#asyncio.wait",
+     "library/asyncio-task#asyncio.as_completed"
+    ]
+   },
+   {
+    "id": "test-034",
+    "recall@5": 0.0,
+    "top": [
+     "library/itertools#itertools.tee",
+     "library/itertools#itertools.tee",
+     "library/itertools#"
+    ]
+   },
+   {
+    "id": "test-039",
+    "recall@5": 0.0,
+    "top": [
+     "library/contextlib#replacing-any-use-of-try-finally-and-flag-variables",
+     "library/contextlib#contextlib.ExitStack.close",
+     "library/contextlib#contextlib.ExitStack.enter_context"
+    ]
+   },
+   {
+    "id": "test-041",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#raising-and-handling-multiple-unrelated-exceptions"
+    ]
+   },
+   {
+    "id": "test-042",
+    "recall@5": 0.0,
+    "top": [
+     "library/os.path#os.path.splitext",
+     "library/os.path#os.path.splitroot",
+     "tutorial/modules#the-dir-function"
+    ]
+   },
+   {
+    "id": "test-045",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/modules#more-on-modules",
+     "tutorial/modules#more-on-modules",
+     "tutorial/modules#the-dir-function"
+    ]
+   },
+   {
+    "id": "test-046",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/datastructures#list.extend",
+     "howto/sorting#sorting-basics",
+     "howto/sorting#sort-stability-and-complex-sorts"
+    ]
+   }
+  ]
+ },
+ "window/hybrid": {
+  "questions": 51,
+  "mrr": 0.6853,
+  "recall@1": 0.5784,
+  "recall@3": 0.7059,
+  "recall@5": 0.7647,
+  "recall@10": 0.8627,
+  "latency_ms_mean": 10.4,
+  "latency_ms_p95": 13.1,
+  "by_category": {
+   "api_usage": {
+    "n": 9,
+    "recall@5": 0.5556,
+    "mrr": 0.4414
+   },
+   "conceptual": {
+    "n": 8,
+    "recall@5": 0.75,
+    "mrr": 0.7917
+   },
+   "direct": {
+    "n": 10,
+    "recall@5": 0.9,
+    "mrr": 0.6833
+   },
+   "identifier": {
+    "n": 7,
+    "recall@5": 0.8571,
+    "mrr": 0.7429
+   },
+   "multi_section": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.9
+   },
+   "paraphrase": {
+    "n": 8,
+    "recall@5": 0.5,
+    "mrr": 0.5139
+   },
+   "version": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "test-009",
+    "recall@5": 0.0,
+    "top": [
+     "howto/functional#built-in-functions",
+     "howto/functional#built-in-functions",
+     "howto/sorting#sort-stability-and-complex-sorts"
+    ]
+   },
+   {
+    "id": "test-016",
+    "recall@5": 0.0,
+    "top": [
+     "howto/functional#generators",
+     "tutorial/classes#generator-expressions",
+     "howto/functional#passing-values-into-a-generator"
+    ]
+   },
+   {
+    "id": "test-018",
+    "recall@5": 0.0,
+    "top": [
+     "library/venv#how-venvs-work",
+     "library/venv#how-venvs-work",
+     "tutorial/venv#creating-virtual-environments"
+    ]
+   },
+   {
+    "id": "test-019",
+    "recall@5": 0.0,
+    "top": [
+     "library/itertools#itertools.combinations",
+     "library/itertools#itertools.combinations_with_replacement",
+     "library/itertools#itertools.permutations"
+    ]
+   },
+   {
+    "id": "test-022",
+    "recall@5": 0.0,
+    "top": [
+     "library/argparse#argparse.ArgumentParser.print_help",
+     "library/contextlib#contextlib.redirect_stdout",
+     "library/argparse#argparse.ArgumentParser.add_subparsers"
+    ]
+   },
+   {
+    "id": "test-023",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#regular-expression-syntax",
+     "library/re#",
+     "library/re#regular-expression-syntax"
+    ]
+   },
+   {
+    "id": "test-025",
+    "recall@5": 0.0,
+    "top": [
+     "library/subprocess#subprocess.Popen",
+     "library/pathlib#comparison-to-the-os-and-os-path-modules",
+     "library/subprocess#subprocess.Popen"
+    ]
+   },
+   {
+    "id": "test-039",
+    "recall@5": 0.0,
+    "top": [
+     "library/contextlib#replacing-any-use-of-try-finally-and-flag-variables",
+     "library/contextlib#contextlib.ExitStack.close",
+     "library/contextlib#contextlib.ExitStack.enter_context"
+    ]
+   },
+   {
+    "id": "test-041",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions"
+    ]
+   },
+   {
+    "id": "test-042",
+    "recall@5": 0.0,
+    "top": [
+     "library/os.path#os.path.splitroot",
+     "library/pathlib#pathlib.Path.walk",
+     "library/os.path#os.path.split"
+    ]
+   },
+   {
+    "id": "test-045",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/modules#more-on-modules",
+     "tutorial/modules#the-dir-function",
+     "tutorial/modules#more-on-modules"
+    ]
+   },
+   {
+    "id": "test-046",
+    "recall@5": 0.0,
+    "top": [
+     "howto/sorting#sorting-basics",
+     "howto/sorting#decorate-sort-undecorate",
+     "howto/sorting#decorate-sort-undecorate"
+    ]
+   }
+  ]
+ },
+ "window/hybrid_rerank": {
+  "questions": 51,
+  "mrr": 0.7296,
+  "recall@1": 0.5784,
+  "recall@3": 0.8137,
+  "recall@5": 0.8725,
+  "recall@10": 0.9216,
+  "latency_ms_mean": 1348.8,
+  "latency_ms_p95": 1575.0,
+  "by_category": {
+   "api_usage": {
+    "n": 9,
+    "recall@5": 0.7778,
+    "mrr": 0.5714
+   },
+   "conceptual": {
+    "n": 8,
+    "recall@5": 1.0,
+    "mrr": 0.7375
+   },
+   "direct": {
+    "n": 10,
+    "recall@5": 1.0,
+    "mrr": 0.95
+   },
+   "identifier": {
+    "n": 7,
+    "recall@5": 0.8571,
+    "mrr": 0.5952
+   },
+   "multi_section": {
+    "n": 5,
+    "recall@5": 0.9,
+    "mrr": 0.9
+   },
+   "paraphrase": {
+    "n": 8,
+    "recall@5": 0.625,
+    "mrr": 0.5
+   },
+   "version": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "test-020",
+    "recall@5": 0.0,
+    "top": [
+     "library/asyncio-task#asyncio.to_thread",
+     "library/asyncio-task#asyncio.run_coroutine_threadsafe",
+     "library/asyncio-task#asyncio.sleep"
+    ]
+   },
+   {
+    "id": "test-023",
+    "recall@5": 0.0,
+    "top": [
+     "library/re#regular-expression-syntax",
+     "library/re#",
+     "library/re#"
+    ]
+   },
+   {
+    "id": "test-029",
+    "recall@5": 0.5,
+    "top": [
+     "library/re#search-vs-match",
+     "library/re#re.Pattern.match",
+     "library/re#re.match"
+    ]
+   },
+   {
+    "id": "test-039",
+    "recall@5": 0.0,
+    "top": [
+     "library/contextlib#catching-exceptions-from-enter-methods",
+     "library/contextlib#contextlib.ExitStack.enter_context",
+     "library/contextlib#contextlib.ExitStack.callback"
+    ]
+   },
+   {
+    "id": "test-041",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions",
+     "tutorial/errors#handling-exceptions"
+    ]
+   },
+   {
+    "id": "test-042",
+    "recall@5": 0.0,
+    "top": [
+     "library/shutil#rmtree-example",
+     "tutorial/datastructures#nested-list-comprehensions",
+     "library/pathlib#pathlib.Path.owner"
+    ]
+   },
+   {
+    "id": "test-046",
+    "recall@5": 0.0,
+    "top": [
+     "howto/sorting#sorting-basics",
+     "tutorial/datastructures#list.extend",
+     "tutorial/datastructures#using-lists-as-stacks"
+    ]
+   }
+  ]
+ }
+}

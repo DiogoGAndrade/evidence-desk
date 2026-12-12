@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Evidence Desk: a recorded walkthrough of an evidence-grounded question answering system over the Python 3.11 and 3.13 documentation, with its benchmark results and limits.">
+  <title>Evidence Desk</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='6' width='14' height='5' fill='%23ffe45c'/%3E%3Cpath d='M2 4h12M2 8.5h12M2 13h8' stroke='%2314213d' stroke-width='1.4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="masthead">
+    <div>
+      <h1>Evidence Desk</h1>
+      <p class="subtitle">Answers that quote the Python documentation, or say that they cannot.</p>
+    </div>
+    <nav aria-label="Views">
+      <button type="button" data-view="explore" aria-current="page">Explore questions</button>
+      <button type="button" data-view="ask" hidden>Ask</button>
+      <button type="button" data-view="benchmark">Benchmark</button>
+      <button type="button" data-view="about">What this is</button>
+    </nav>
+  </header>
+
+  <p id="mode-banner" class="banner" role="note"></p>
+
+  <main id="main">
+    <section id="view-explore" aria-label="Recorded questions">
+      <div class="explorer">
+        <nav id="question-list" aria-label="Recorded questions"></nav>
+        <div id="question-detail" tabindex="-1"></div>
+      </div>
+    </section>
+
+    <section id="view-ask" aria-label="Ask a question" hidden>
+      <form id="ask-form">
+        <label for="question">Your question about the Python documentation</label>
+        <div class="question-row">
+          <input id="question" name="question" maxlength="600" autocomplete="off" required
+                 placeholder="What is functools.cache equivalent to?">
+          <button type="submit" id="ask-button">Find evidence</button>
+        </div>
+        <div class="options">
+          <fieldset id="versions"><legend>Python version</legend></fieldset>
+          <label>Retrieval
+            <select id="retrieval-mode">
+              <option value="hybrid">Hybrid</option>
+              <option value="hybrid_rerank">Hybrid with reranking</option>
+              <option value="dense">Dense only</option>
+              <option value="lexical">Lexical only</option>
+            </select>
+          </label>
+          <label>Answer
+            <select id="generation-mode">
+              <option value="extractive">Quote the sources</option>
+              <option value="llm">Write with the local model</option>
+            </select>
+          </label>
+        </div>
+        <p id="llm-state" class="hint"></p>
+      </form>
+      <div id="examples" class="examples"></div>
+      <p id="status" role="status" aria-live="polite"></p>
+      <div id="result" class="desk" hidden>
+        <article id="live-answer" aria-label="Answer"></article>
+        <aside aria-label="Source passages">
+          <h2>Source passages</h2>
+          <p class="hint">Ranked by retrieval. Scores order passages; they are not probabilities that a passage is correct.</p>
+          <ol id="live-sources"></ol>
+        </aside>
+      </div>
+    </section>
+
+    <section id="view-benchmark" aria-label="Benchmark results" hidden>
+      <h2>Benchmark results</h2>
+      <p class="hint">Every number on this page was copied from a result file in the repository, produced by the scripts in <code>scripts/</code>. The questions and the judgments of what counts as a correct answer were written by an AI assistant and checked against the source text by script. No person has validated them.</p>
+      <div id="benchmark"></div>
+    </section>
+
+    <section id="view-about" aria-label="What this is" hidden>
+      <div id="about" class="prose"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Quoted text comes from the <a href="https://docs.python.org/3/license.html" rel="noreferrer noopener">Python documentation</a>, © Python Software Foundation, under the PSF License Version 2. Code examples in it are also available under Zero-Clause BSD. The source code of this project is under the MIT licence. This project is not affiliated with or endorsed by the Python Software Foundation.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

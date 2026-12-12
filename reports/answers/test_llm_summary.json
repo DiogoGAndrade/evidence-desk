@@ -1,0 +1,126 @@
+{
+ "questions": 65,
+ "answerable": 51,
+ "unanswerable": 14,
+ "incorrect_abstention": {
+  "n": 5,
+  "of": 51,
+  "rate": 0.098,
+  "ci95": [
+   0.043,
+   0.21
+  ]
+ },
+ "correct_abstention": {
+  "n": 8,
+  "of": 14,
+  "rate": 0.5714,
+  "ci95": [
+   0.326,
+   0.786
+  ]
+ },
+ "fact_coverage_mean_when_answered": 0.808,
+ "all_facts_over_answerable": {
+  "n": 36,
+  "of": 51,
+  "rate": 0.7059,
+  "ci95": [
+   0.57,
+   0.813
+  ]
+ },
+ "gold_passage_cited_when_answered": {
+  "n": 36,
+  "of": 46,
+  "rate": 0.7826,
+  "ci95": [
+   0.644,
+   0.877
+  ]
+ },
+ "statements": 86,
+ "statements_with_valid_citation": 86,
+ "statements_flagged_unsupported_terms": 6,
+ "citations": 140,
+ "wrong_version_citations": 0,
+ "latency_s_mean": 32.786,
+ "latency_s_p95": 55.893,
+ "by_category": {
+  "api_usage": {
+   "n": 9,
+   "abstained": 0,
+   "all_facts": 6
+  },
+  "conceptual": {
+   "n": 8,
+   "abstained": 2,
+   "all_facts": 3
+  },
+  "direct": {
+   "n": 10,
+   "abstained": 0,
+   "all_facts": 9
+  },
+  "identifier": {
+   "n": 7,
+   "abstained": 1,
+   "all_facts": 6
+  },
+  "insufficient": {
+   "n": 6,
+   "abstained": 3,
+   "all_facts": 0
+  },
+  "multi_section": {
+   "n": 5,
+   "abstained": 0,
+   "all_facts": 5
+  },
+  "out_of_corpus": {
+   "n": 6,
+   "abstained": 3,
+   "all_facts": 0
+  },
+  "paraphrase": {
+   "n": 8,
+   "abstained": 2,
+   "all_facts": 4
+  },
+  "version": {
+   "n": 6,
+   "abstained": 2,
+   "all_facts": 3
+  }
+ },
+ "python_rss_mb_at_end": 1081,
+ "retrieval": {
+  "strategy": "section",
+  "mode": "hybrid_rerank",
+  "top_k": 5,
+  "candidates": 50,
+  "rerank_candidates": 20,
+  "rrf_k": 60
+ },
+ "abstention": {
+  "min_dense": 0.7,
+  "min_coverage": 0.6,
+  "min_rerank": -100.0
+ },
+ "model": {
+  "name": "phi3:latest",
+  "digest": "4f2222927938",
+  "options": {
+   "temperature": 0.0,
+   "seed": 42,
+   "num_ctx": 4096,
+   "num_predict": 320
+  }
+ },
+ "prompt_tokens_total": 66870,
+ "output_tokens_total": 4108,
+ "model_retries": 2,
+ "model_claims": 86,
+ "model_invalid_ids": 0,
+ "model_dropped_uncited": 0
+}

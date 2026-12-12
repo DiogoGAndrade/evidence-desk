@@ -1,0 +1,121 @@
+{
+ "questions": 64,
+ "answerable": 32,
+ "unanswerable": 32,
+ "incorrect_abstention": {
+  "n": 8,
+  "of": 32,
+  "rate": 0.25,
+  "ci95": [
+   0.133,
+   0.421
+  ]
+ },
+ "correct_abstention": {
+  "n": 30,
+  "of": 32,
+  "rate": 0.9375,
+  "ci95": [
+   0.799,
+   0.983
+  ]
+ },
+ "fact_coverage_mean_when_answered": 0.7917,
+ "all_facts_over_answerable": {
+  "n": 19,
+  "of": 32,
+  "rate": 0.5938,
+  "ci95": [
+   0.423,
+   0.745
+  ]
+ },
+ "gold_passage_cited_when_answered": {
+  "n": 18,
+  "of": 24,
+  "rate": 0.75,
+  "ci95": [
+   0.551,
+   0.88
+  ]
+ },
+ "statements": 40,
+ "statements_with_valid_citation": 40,
+ "statements_flagged_unsupported_terms": 0,
+ "citations": 58,
+ "wrong_version_citations": 0,
+ "latency_s_mean": 37.0,
+ "latency_s_p95": 129.014,
+ "by_category": {
+  "api_usage": {
+   "n": 5,
+   "abstained": 2,
+   "all_facts": 2
+  },
+  "conceptual": {
+   "n": 7,
+   "abstained": 1,
+   "all_facts": 4
+  },
+  "direct": {
+   "n": 14,
+   "abstained": 3,
+   "all_facts": 10
+  },
+  "identifier": {
+   "n": 3,
+   "abstained": 0,
+   "all_facts": 3
+  },
+  "insufficient": {
+   "n": 20,
+   "abstained": 18,
+   "all_facts": 0
+  },
+  "out_of_corpus": {
+   "n": 10,
+   "abstained": 10,
+   "all_facts": 0
+  },
+  "paraphrase": {
+   "n": 2,
+   "abstained": 2,
+   "all_facts": 0
+  },
+  "version": {
+   "n": 3,
+   "abstained": 2,
+   "all_facts": 0
+  }
+ },
+ "python_rss_mb_at_end": 806,
+ "retrieval": {
+  "strategy": "section",
+  "mode": "hybrid_rerank",
+  "top_k": 5,
+  "candidates": 50,
+  "rerank_candidates": 20,
+  "rrf_k": 60
+ },
+ "abstention": {
+  "min_dense": 0.0,
+  "min_coverage": 0.0,
+  "min_rerank": 3.0
+ },
+ "model": {
+  "name": "phi3:latest",
+  "digest": "4f2222927938",
+  "options": {
+   "temperature": 0.0,
+   "seed": 42,
+   "num_ctx": 4096,
+   "num_predict": 320
+  }
+ },
+ "prompt_tokens_total": 36360,
+ "output_tokens_total": 1921,
+ "model_retries": 0,
+ "model_claims": 40,
+ "model_invalid_ids": 0,
+ "model_dropped_uncited": 0
+}

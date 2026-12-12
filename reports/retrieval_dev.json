@@ -1,0 +1,898 @@
+{
+ "section/lexical": {
+  "questions": 32,
+  "mrr": 0.6375,
+  "recall@1": 0.5469,
+  "recall@3": 0.6406,
+  "recall@5": 0.7656,
+  "recall@10": 0.8125,
+  "latency_ms_mean": 2.5,
+  "latency_ms_p95": 4.1,
+  "by_category": {
+   "api_usage": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.5567
+   },
+   "conceptual": {
+    "n": 5,
+    "recall@5": 0.8,
+    "mrr": 0.64
+   },
+   "direct": {
+    "n": 7,
+    "recall@5": 0.8571,
+    "mrr": 0.8095
+   },
+   "identifier": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 0.8125
+   },
+   "multi_section": {
+    "n": 3,
+    "recall@5": 0.5,
+    "mrr": 0.5
+   },
+   "paraphrase": {
+    "n": 5,
+    "recall@5": 0.2,
+    "mrr": 0.2
+   },
+   "version": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "dev-001",
+    "recall@5": 0.0,
+    "top": [
+     "library/functools#functools.lru_cache",
+     "library/functools#functools.lru_cache",
+     "library/functools#functools.lru_cache"
+    ]
+   },
+   {
+    "id": "dev-009",
+    "recall@5": 0.0,
+    "top": [
+     "library/dataclasses#default-factory-functions",
+     "library/dataclasses#dataclasses.field",
+     "library/dataclasses#dataclasses.field"
+    ]
+   },
+   {
+    "id": "dev-019",
+    "recall@5": 0.5,
+    "top": [
+     "library/functools#functools.cached_property",
+     "library/functools#functools.cached_property",
+     "library/functools#functools.cached_property"
+    ]
+   },
+   {
+    "id": "dev-020",
+    "recall@5": 0.0,
+    "top": [
+     "howto/logging#loggers",
+     "library/logging#logging.setLogRecordFactory",
+     "howto/descriptor#managed-attributes"
+    ]
+   },
+   {
+    "id": "dev-025",
+    "recall@5": 0.0,
+    "top": [
+     "howto/logging#configuring-logging-for-a-library",
+     "library/json#repeated-names-within-an-object",
+     "library/itertools#"
+    ]
+   },
+   {
+    "id": "dev-026",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/datastructures#more-on-conditions",
+     "library/collections#counter-objects",
+     "library/functools#functools.cmp_to_key"
+    ]
+   },
+   {
+    "id": "dev-027",
+    "recall@5": 0.0,
+    "top": [
+     "library/subprocess#subprocess.Popen.terminate",
+     "library/pathlib#operators",
+     "library/sqlite3#sqlite3.DataError"
+    ]
+   },
+   {
+    "id": "dev-029",
+    "recall@5": 0.0,
+    "top": [
+     "library/os.path#os.path.splitext",
+     "library/shutil#shutil.which",
+     "library/sqlite3#sqlite3.Connection.load_extension"
+    ]
+   }
+  ]
+ },
+ "section/dense": {
+  "questions": 32,
+  "mrr": 0.6531,
+  "recall@1": 0.4688,
+  "recall@3": 0.7344,
+  "recall@5": 0.8906,
+  "recall@10": 0.8906,
+  "latency_ms_mean": 9.7,
+  "latency_ms_p95": 11.0,
+  "by_category": {
+   "api_usage": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.64
+   },
+   "conceptual": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.7667
+   },
+   "direct": {
+    "n": 7,
+    "recall@5": 1.0,
+    "mrr": 0.7143
+   },
+   "identifier": {
+    "n": 4,
+    "recall@5": 0.75,
+    "mrr": 0.5833
+   },
+   "multi_section": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 0.8333
+   },
+   "paraphrase": {
+    "n": 5,
+    "recall@5": 0.5,
+    "mrr": 0.2067
+   },
+   "version": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "dev-024",
+    "recall@5": 0.0,
+    "top": [
+     "library/argparse#exit-on-error",
+     "library/contextlib#contextlib.AsyncExitStack.push_async_exit",
+     "library/venv#an-example-of-extending-envbuilder"
+    ]
+   },
+   {
+    "id": "dev-025",
+    "recall@5": 0.5,
+    "top": [
+     "library/itertools#itertools.repeat",
+     "library/itertools#itertools-recipes",
+     "library/functools#functools.cache"
+    ]
+   },
+   {
+    "id": "dev-027",
+    "recall@5": 0.0,
+    "top": [
+     "library/asyncio-task#asyncio.timeout",
+     "library/asyncio-task#asyncio.timeout",
+     "library/subprocess#subprocess.Popen.terminate"
+    ]
+   },
+   {
+    "id": "dev-028",
+    "recall@5": 0.0,
+    "top": [
+     "library/pathlib#pattern-language",
+     "library/pathlib#corresponding-tools",
+     "library/pathlib#operators"
+    ]
+   }
+  ]
+ },
+ "section/hybrid": {
+  "questions": 32,
+  "mrr": 0.6969,
+  "recall@1": 0.5469,
+  "recall@3": 0.7188,
+  "recall@5": 0.8281,
+  "recall@10": 0.8906,
+  "latency_ms_mean": 12.8,
+  "latency_ms_p95": 19.8,
+  "by_category": {
+   "api_usage": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.8
+   },
+   "conceptual": {
+    "n": 5,
+    "recall@5": 0.8,
+    "mrr": 0.6867
+   },
+   "direct": {
+    "n": 7,
+    "recall@5": 1.0,
+    "mrr": 0.7429
+   },
+   "identifier": {
+    "n": 4,
+    "recall@5": 0.75,
+    "mrr": 0.75
+   },
+   "multi_section": {
+    "n": 3,
+    "recall@5": 0.8333,
+    "mrr": 1.0
+   },
+   "paraphrase": {
+    "n": 5,
+    "recall@5": 0.4,
+    "mrr": 0.1333
+   },
+   "version": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "dev-009",
+    "recall@5": 0.0,
+    "top": [
+     "library/dataclasses#dataclasses.field",
+     "library/dataclasses#dataclasses.dataclass",
+     "library/dataclasses#default-factory-functions"
+    ]
+   },
+   {
+    "id": "dev-020",
+    "recall@5": 0.5,
+    "top": [
+     "library/logging#logging.exception",
+     "howto/logging#logging-to-a-file",
+     "library/logging#logging.LogRecord"
+    ]
+   },
+   {
+    "id": "dev-024",
+    "recall@5": 0.0,
+    "top": [
+     "library/argparse#exit-on-error",
+     "library/contextlib#contextlib.AsyncExitStack.push_async_exit",
+     "library/venv#an-example-of-extending-envbuilder"
+    ]
+   },
+   {
+    "id": "dev-025",
+    "recall@5": 0.0,
+    "top": [
+     "library/itertools#itertools-recipes",
+     "library/itertools#",
+     "tutorial/controlflow#default-argument-values"
+    ]
+   },
+   {
+    "id": "dev-026",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/datastructures#more-on-conditions",
+     "tutorial/datastructures#more-on-conditions",
+     "howto/sorting#comparison-functions"
+    ]
+   },
+   {
+    "id": "dev-029",
+    "recall@5": 0.0,
+    "top": [
+     "library/os.path#os.path.splitext",
+     "library/pathlib#pathlib.PurePath.suffix",
+     "library/shutil#shutil.which"
+    ]
+   }
+  ]
+ },
+ "section/hybrid_rerank": {
+  "questions": 32,
+  "mrr": 0.7315,
+  "recall@1": 0.5781,
+  "recall@3": 0.7969,
+  "recall@5": 0.8906,
+  "recall@10": 0.9688,
+  "latency_ms_mean": 1330.0,
+  "latency_ms_p95": 1670.3,
+  "by_category": {
+   "api_usage": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.9
+   },
+   "conceptual": {
+    "n": 5,
+    "recall@5": 0.8,
+    "mrr": 0.67
+   },
+   "direct": {
+    "n": 7,
+    "recall@5": 1.0,
+    "mrr": 0.8571
+   },
+   "identifier": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 0.6458
+   },
+   "multi_section": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 0.6667
+   },
+   "paraphrase": {
+    "n": 5,
+    "recall@5": 0.5,
+    "mrr": 0.3952
+   },
+   "version": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "dev-009",
+    "recall@5": 0.0,
+    "top": [
+     "library/dataclasses#default-factory-functions",
+     "library/dataclasses#mutable-default-values",
+     "library/dataclasses#dataclasses.dataclass"
+    ]
+   },
+   {
+    "id": "dev-025",
+    "recall@5": 0.5,
+    "top": [
+     "library/bisect#examples",
+     "library/functools#functools.lru_cache",
+     "tutorial/controlflow#default-argument-values"
+    ]
+   },
+   {
+    "id": "dev-027",
+    "recall@5": 0.0,
+    "top": [
+     "library/subprocess#subprocess.Popen.terminate",
+     "library/subprocess#subprocess.run",
+     "library/subprocess#subprocess.Popen.wait"
+    ]
+   },
+   {
+    "id": "dev-029",
+    "recall@5": 0.0,
+    "top": [
+     "library/pathlib#pathlib.Path.rename",
+     "library/pathlib#pathlib.Path.replace",
+     "library/os.path#os.path.splitext"
+    ]
+   }
+  ]
+ },
+ "window/lexical": {
+  "questions": 32,
+  "mrr": 0.662,
+  "recall@1": 0.5312,
+  "recall@3": 0.7188,
+  "recall@5": 0.75,
+  "recall@10": 0.8438,
+  "latency_ms_mean": 2.6,
+  "latency_ms_p95": 4.6,
+  "by_category": {
+   "api_usage": {
+    "n": 5,
+    "recall@5": 0.6,
+    "mrr": 0.475
+   },
+   "conceptual": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.6667
+   },
+   "direct": {
+    "n": 7,
+    "recall@5": 0.8571,
+    "mrr": 0.8061
+   },
+   "identifier": {
+    "n": 4,
+    "recall@5": 1.0,
+    "mrr": 0.8333
+   },
+   "multi_section": {
+    "n": 3,
+    "recall@5": 0.6667,
+    "mrr": 0.8333
+   },
+   "paraphrase": {
+    "n": 5,
+    "recall@5": 0.2,
+    "mrr": 0.2
+   },
+   "version": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "dev-001",
+    "recall@5": 0.0,
+    "top": [
+     "library/functools#functools.lru_cache",
+     "library/functools#functools.lru_cache",
+     "library/functools#functools.total_ordering"
+    ]
+   },
+   {
+    "id": "dev-016",
+    "recall@5": 0.0,
+    "top": [
+     "library/dataclasses#dataclasses.astuple",
+     "library/dataclasses#dataclasses.asdict",
+     "library/dataclasses#dataclasses.replace"
+    ]
+   },
+   {
+    "id": "dev-017",
+    "recall@5": 0.0,
+    "top": [
+     "library/json#json.dump",
+     "library/json#",
+     "library/json#"
+    ]
+   },
+   {
+    "id": "dev-019",
+    "recall@5": 0.5,
+    "top": [
+     "library/functools#functools.cached_property",
+     "library/functools#functools.cached_property",
+     "library/functools#functools.cached_property"
+    ]
+   },
+   {
+    "id": "dev-020",
+    "recall@5": 0.5,
+    "top": [
+     "library/logging#logging.setLogRecordFactory",
+     "library/logging#logging.exception",
+     "howto/logging#advanced-logging-tutorial"
+    ]
+   },
+   {
+    "id": "dev-025",
+    "recall@5": 0.0,
+    "top": [
+     "howto/logging#configuring-logging-for-a-library",
+     "library/json#infinite-and-nan-number-values",
+     "tutorial/modules#standard-modules"
+    ]
+   },
+   {
+    "id": "dev-026",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/datastructures#more-on-conditions",
+     "tutorial/datastructures#more-on-conditions",
+     "library/collections#counter-objects"
+    ]
+   },
+   {
+    "id": "dev-027",
+    "recall@5": 0.0,
+    "top": [
+     "library/subprocess#subprocess.Popen.terminate",
+     "library/pathlib#operators",
+     "library/subprocess#exceptions"
+    ]
+   },
+   {
+    "id": "dev-029",
+    "recall@5": 0.0,
+    "top": [
+     "library/shutil#shutil.which",
+     "library/os.path#os.path.splitext",
+     "library/sqlite3#sqlite3.Connection.enable_load_extension"
+    ]
+   }
+  ]
+ },
+ "window/dense": {
+  "questions": 32,
+  "mrr": 0.6009,
+  "recall@1": 0.4531,
+  "recall@3": 0.6719,
+  "recall@5": 0.75,
+  "recall@10": 0.9062,
+  "latency_ms_mean": 11.0,
+  "latency_ms_p95": 13.7,
+  "by_category": {
+   "api_usage": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.85
+   },
+   "conceptual": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.6333
+   },
+   "direct": {
+    "n": 7,
+    "recall@5": 0.8571,
+    "mrr": 0.6706
+   },
+   "identifier": {
+    "n": 4,
+    "recall@5": 0.75,
+    "mrr": 0.625
+   },
+   "multi_section": {
+    "n": 3,
+    "recall@5": 0.5,
+    "mrr": 0.4921
+   },
+   "paraphrase": {
+    "n": 5,
+    "recall@5": 0.1,
+    "mrr": 0.1283
+   },
+   "version": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 0.8333
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "dev-002",
+    "recall@5": 0.0,
+    "top": [
+     "library/collections#ordereddict-examples-and-recipes",
+     "library/functools#functools.lru_cache",
+     "library/functools#functools.lru_cache"
+    ]
+   },
+   {
+    "id": "dev-019",
+    "recall@5": 0.5,
+    "top": [
+     "library/functools#functools.cached_property",
+     "library/functools#functools.cached_property",
+     "library/functools#functools.cached_property"
+    ]
+   },
+   {
+    "id": "dev-020",
+    "recall@5": 0.0,
+    "top": [
+     "howto/logging#exceptions-raised-during-logging",
+     "library/logging#logging.Logger.debug",
+     "howto/logging#logging-levels"
+    ]
+   },
+   {
+    "id": "dev-024",
+    "recall@5": 0.0,
+    "top": [
+     "library/contextlib#replacing-any-use-of-try-finally-and-flag-variables",
+     "library/contextlib#replacing-any-use-of-try-finally-and-flag-variables",
+     "library/contextlib#contextlib.ExitStack.close"
+    ]
+   },
+   {
+    "id": "dev-025",
+    "recall@5": 0.5,
+    "top": [
+     "library/itertools#itertools-recipes",
+     "library/itertools#itertools.repeat",
+     "library/itertools#itertools-recipes"
+    ]
+   },
+   {
+    "id": "dev-026",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/datastructures#more-on-conditions",
+     "tutorial/datastructures#more-on-conditions",
+     "library/functools#functools.total_ordering"
+    ]
+   },
+   {
+    "id": "dev-027",
+    "recall@5": 0.0,
+    "top": [
+     "library/asyncio-task#asyncio.timeout",
+     "library/asyncio-task#asyncio.timeout.Timeout",
+     "library/asyncio-task#asyncio.shield"
+    ]
+   },
+   {
+    "id": "dev-028",
+    "recall@5": 0.0,
+    "top": [
+     "library/pathlib#basic-use",
+     "library/pathlib#pathlib.Path.from_uri",
+     "library/pathlib#corresponding-tools"
+    ]
+   },
+   {
+    "id": "dev-029",
+    "recall@5": 0.0,
+    "top": [
+     "library/os.path#os.path.splitext",
+     "library/os.path#os.path.splitext",
+     "library/pathlib#operators"
+    ]
+   }
+  ]
+ },
+ "window/hybrid": {
+  "questions": 32,
+  "mrr": 0.686,
+  "recall@1": 0.5469,
+  "recall@3": 0.7188,
+  "recall@5": 0.7344,
+  "recall@10": 0.8438,
+  "latency_ms_mean": 11.6,
+  "latency_ms_p95": 15.2,
+  "by_category": {
+   "api_usage": {
+    "n": 5,
+    "recall@5": 0.8,
+    "mrr": 0.6286
+   },
+   "conceptual": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.8
+   },
+   "direct": {
+    "n": 7,
+    "recall@5": 0.7143,
+    "mrr": 0.7585
+   },
+   "identifier": {
+    "n": 4,
+    "recall@5": 0.75,
+    "mrr": 0.75
+   },
+   "multi_section": {
+    "n": 3,
+    "recall@5": 0.8333,
+    "mrr": 1.0
+   },
+   "paraphrase": {
+    "n": 5,
+    "recall@5": 0.2,
+    "mrr": 0.2
+   },
+   "version": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 0.8333
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "dev-001",
+    "recall@5": 0.0,
+    "top": [
+     "library/functools#functools.lru_cache",
+     "library/functools#functools.lru_cache",
+     "library/functools#functools.lru_cache"
+    ]
+   },
+   {
+    "id": "dev-002",
+    "recall@5": 0.0,
+    "top": [
+     "library/functools#functools.lru_cache",
+     "library/functools#functools.lru_cache",
+     "library/functools#functools.lru_cache"
+    ]
+   },
+   {
+    "id": "dev-016",
+    "recall@5": 0.0,
+    "top": [
+     "library/dataclasses#dataclasses.replace",
+     "library/dataclasses#dataclasses.asdict",
+     "library/dataclasses#dataclasses.astuple"
+    ]
+   },
+   {
+    "id": "dev-020",
+    "recall@5": 0.5,
+    "top": [
+     "library/logging#logging.exception",
+     "howto/logging#loggers",
+     "library/logging#logging.Logger.debug"
+    ]
+   },
+   {
+    "id": "dev-024",
+    "recall@5": 0.0,
+    "top": [
+     "library/argparse#argparse.ArgumentParser.error",
+     "library/venv#an-example-of-extending-envbuilder",
+     "library/contextlib#contextlib.ExitStack.enter_context"
+    ]
+   },
+   {
+    "id": "dev-025",
+    "recall@5": 0.0,
+    "top": [
+     "howto/logging#optimization",
+     "library/itertools#",
+     "library/functools#functools.lru_cache"
+    ]
+   },
+   {
+    "id": "dev-026",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/datastructures#more-on-conditions",
+     "tutorial/datastructures#more-on-conditions",
+     "library/dataclasses#dataclasses.dataclass"
+    ]
+   },
+   {
+    "id": "dev-027",
+    "recall@5": 0.0,
+    "top": [
+     "library/subprocess#subprocess.Popen.terminate",
+     "library/asyncio-task#asyncio.timeout_at",
+     "library/subprocess#subprocess.run"
+    ]
+   },
+   {
+    "id": "dev-029",
+    "recall@5": 0.0,
+    "top": [
+     "library/os.path#os.path.splitext",
+     "library/os.path#os.path.splitext",
+     "library/pathlib#pathlib.PurePath.suffix"
+    ]
+   }
+  ]
+ },
+ "window/hybrid_rerank": {
+  "questions": 32,
+  "mrr": 0.5773,
+  "recall@1": 0.4219,
+  "recall@3": 0.6719,
+  "recall@5": 0.7969,
+  "recall@10": 0.8594,
+  "latency_ms_mean": 1518.3,
+  "latency_ms_p95": 1740.2,
+  "by_category": {
+   "api_usage": {
+    "n": 5,
+    "recall@5": 0.8,
+    "mrr": 0.5733
+   },
+   "conceptual": {
+    "n": 5,
+    "recall@5": 1.0,
+    "mrr": 0.7667
+   },
+   "direct": {
+    "n": 7,
+    "recall@5": 1.0,
+    "mrr": 0.5333
+   },
+   "identifier": {
+    "n": 4,
+    "recall@5": 0.75,
+    "mrr": 0.75
+   },
+   "multi_section": {
+    "n": 3,
+    "recall@5": 0.8333,
+    "mrr": 0.5278
+   },
+   "paraphrase": {
+    "n": 5,
+    "recall@5": 0.2,
+    "mrr": 0.225
+   },
+   "version": {
+    "n": 3,
+    "recall@5": 1.0,
+    "mrr": 0.7778
+   }
+  },
+  "failures_at_5": [
+   {
+    "id": "dev-016",
+    "recall@5": 0.0,
+    "top": [
+     "library/dataclasses#dataclasses.replace",
+     "library/dataclasses#dataclasses.asdict",
+     "library/dataclasses#dataclasses.astuple"
+    ]
+   },
+   {
+    "id": "dev-020",
+    "recall@5": 0.5,
+    "top": [
+     "howto/logging#loggers",
+     "howto/logging#exceptions-raised-during-logging",
+     "library/logging#logging.exception"
+    ]
+   },
+   {
+    "id": "dev-024",
+    "recall@5": 0.0,
+    "top": [
+     "library/argparse#argparse.ArgumentParser.error",
+     "library/argparse#prog",
+     "library/argparse#add-help"
+    ]
+   },
+   {
+    "id": "dev-025",
+    "recall@5": 0.0,
+    "top": [
+     "library/itertools#itertools-recipes",
+     "library/functools#functools.lru_cache",
+     "library/itertools#itertools.repeat"
+    ]
+   },
+   {
+    "id": "dev-026",
+    "recall@5": 0.0,
+    "top": [
+     "tutorial/datastructures#more-on-conditions",
+     "library/dataclasses#dataclasses.field",
+     "library/dataclasses#dataclasses.dataclass"
+    ]
+   },
+   {
+    "id": "dev-027",
+    "recall@5": 0.0,
+    "top": [
+     "library/subprocess#subprocess.Popen.terminate",
+     "library/subprocess#subprocess.run",
+     "library/subprocess#subprocess.Popen.communicate"
+    ]
+   },
+   {
+    "id": "dev-029",
+    "recall@5": 0.0,
+    "top": [
+     "library/pathlib#pathlib.Path.replace",
+     "library/pathlib#pathlib.Path.hardlink_to",
+     "library/pathlib#pathlib.Path.owner"
+    ]
+   }
+  ]
+ }
+}

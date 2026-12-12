@@ -1,0 +1,21 @@
+# Local environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# Generated indexes, model weights, logs
+artifacts/
+models/
+logs/
+*.onnx
+*.npy
+*.sqlite
+# Downloaded corpus (reproducible via scripts/fetch_corpus.py)
+data/raw/
+data/processed/
+*.log
+
+# Built public snapshot
+dist/

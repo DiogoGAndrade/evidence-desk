@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-12",
+ "runs": {
+  "test_extractive": {
+   "counts_match": true,
+   "questions": 65,
+   "decisions_that_differ": []
+  },
+  "final2_extractive_previous_gate": {
+   "counts_match": true,
+   "questions": 64,
+   "decisions_that_differ": []
+  },
+  "final2_extractive": {
+   "counts_match": true,
+   "questions": 64,
+   "decisions_that_differ": []
+  },
+  "final3_extractive_previous_gate_no_premise_checks": {
+   "counts_match": true,
+   "questions": 53,
+   "decisions_that_differ": []
+  },
+  "final3_extractive_no_premise_checks": {
+   "counts_match": true,
+   "questions": 53,
+   "decisions_that_differ": []
+  },
+  "final3_extractive": {
+   "counts_match": true,
+   "questions": 53,
+   "decisions_that_differ": []
+  }
+ }
+}

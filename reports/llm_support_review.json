@@ -1,0 +1,789 @@
+{
+ "summary": {
+  "reviewer": "AI assistant (also the system's author); not human validated",
+  "claims": 86,
+  "supported": 62,
+  "partial": 6,
+  "unsupported": 18,
+  "unsupported_on_answerable_questions": 13,
+  "claims_on_answerable_questions": 80,
+  "mechanically_flagged": 6,
+  "flagged_and_unsupported": 5
+ },
+ "verdicts": [
+  {
+   "id": "test-001",
+   "claim": 1,
+   "text": "Fill missing values with None by default",
+   "verdict": "unsupported",
+   "note": "cited sentence says nothing about the fill value",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-002",
+   "claim": 1,
+   "text": "most_common lists elements in the order they were encountered.",
+   "verdict": "unsupported",
+   "note": "citation covers ordering by count, not the order of ties",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-002",
+   "claim": 2,
+   "text": "Counter.most_common returns all elements in the counter if n is omitted.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-003",
+   "claim": 1,
+   "text": "Protect an awaitable object from being cancelled.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-004",
+   "claim": 1,
+   "text": "Return `None` if the string does not match the pattern; note that this is different from a zero-length match.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-005",
+   "claim": 1,
+   "text": "Return disk usage statistics about the given path as a named tuple with the attributes total, used and free, which are the amount of total, used and free space, in bytes.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-006",
+   "claim": 1,
+   "text": "Raises StatisticsError for an empty dataset.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-007",
+   "claim": 1,
+   "text": "Raises IndexError.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-008",
+   "claim": 1,
+   "text": "Return an empty list",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-009",
+   "claim": 1,
+   "text": "Python's built-in sorts are guaranteed to be stable.",
+   "verdict": "unsupported",
+   "note": "cited sentences do not mention stability",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-010",
+   "claim": 1,
+   "text": "enum.unique raises a ValueError when it finds aliases.",
+   "verdict": "unsupported",
+   "note": "cited sentence does not mention ValueError",
+   "mechanically_flagged": true,
+   "answerable": true
+  },
+  {
+   "id": "test-011",
+   "claim": 1,
+   "text": "A file passed to csv.reader should be opened with newline set to an empty string to ensure compatibility with Windows systems, where the default newline character is '\r\n'.",
+   "verdict": "partial",
+   "note": "newline rule supported, Windows rationale is not",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-011",
+   "claim": 2,
+   "text": "csvfile can be any object with a write method, commonly a file-like object or a list.",
+   "verdict": "unsupported",
+   "note": "false: the reader takes an iterable of strings, not an object with write",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-012",
+   "claim": 1,
+   "text": "Aware datetime objects include time zone information.",
+   "verdict": "partial",
+   "note": "cited conditions imply it loosely",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-012",
+   "claim": 2,
+   "text": "Naive datetime objects do not contain time zone information.",
+   "verdict": "partial",
+   "note": "cited conditions imply it loosely",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-012",
+   "claim": 3,
+   "text": "Aware datetime objects can locate themselves relative to other aware objects.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-012",
+   "claim": 4,
+   "text": "Naive datetime objects cannot unambiguously locate themselves relative to other datetime objects.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-014",
+   "claim": 1,
+   "text": "Python does not have truly private instance variables.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-015",
+   "claim": 1,
+   "text": "The original items do not have to be comparable because the ordering of the decorated tuples will be determined by at most the first two items.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-015",
+   "claim": 2,
+   "text": "The sort is stable -- if two items have the same key, their order will be preserved in the sorted list.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-015",
+   "claim": 3,
+   "text": "So for example the original list could contain complex numbers which cannot be sorted directly.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-017",
+   "claim": 1,
+   "text": "A ChainMap groups multiple dicts or other mappings together to create a single, updateable view.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-017",
+   "claim": 2,
+   "text": "Lookups search the underlying mappings successively until a key is found.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-018",
+   "claim": 1,
+   "text": "Check `sys.prefix != sys.base_prefix`",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-019",
+   "claim": 1,
+   "text": "Use itertools.batched to batch data from the iterable into tuples of length n.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-020",
+   "claim": 1,
+   "text": "Use asyncio.to_thread() to run blocking_io in a separate thread without blocking the event loop.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": true,
+   "answerable": true
+  },
+  {
+   "id": "test-021",
+   "claim": 1,
+   "text": "Use ContextDecorator to create a context manager that can be used as a decorator.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-021",
+   "claim": 2,
+   "text": "Define a class with __enter__ and __exit__ methods.",
+   "verdict": "unsupported",
+   "note": "citation does not mention __enter__ or __exit__",
+   "mechanically_flagged": true,
+   "answerable": true
+  },
+  {
+   "id": "test-021",
+   "claim": 3,
+   "text": "Apply the context manager as a decorator to a function.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-022",
+   "claim": 1,
+   "text": "Capture the output of help() into a string using io.StringIO()",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-023",
+   "claim": 1,
+   "text": "Use Python's raw string notation for regular expression patterns.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-024",
+   "claim": 1,
+   "text": "Use random.sample to pick several unique elements from a list at random without modifying it.",
+   "verdict": "partial",
+   "note": "'without modifying it' is not in the cited sentence",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-025",
+   "claim": 1,
+   "text": "Use shutil.which",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-026",
+   "claim": 1,
+   "text": "To create a virtual environment, use the `venv` module with the `python -m venv` command.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-027",
+   "claim": 1,
+   "text": "Use concurrent.futures.as_completed to return futures as they complete.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-028",
+   "claim": 1,
+   "text": "copy2 preserves file metadata",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-028",
+   "claim": 2,
+   "text": "copy2 uses copystat to copy file metadata",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-028",
+   "claim": 3,
+   "text": "copy2 raises no exceptions",
+   "verdict": "unsupported",
+   "note": "overgeneralises a narrower statement about unpreservable metadata",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-028",
+   "claim": 4,
+   "text": "copy2 is available on all platforms",
+   "verdict": "unsupported",
+   "note": "contradicts the cited sentence",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-029",
+   "claim": 1,
+   "text": "re.match only checks for a match at the beginning of the string, while re.search checks for a match anywhere in the string.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-030",
+   "claim": 1,
+   "text": "If a timeout occurs, asyncio.wait_for cancels the awaited object and raises TimeoutError.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-030",
+   "claim": 2,
+   "text": "To prevent the awaited object from being cancelled, wrap it in shield.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-031",
+   "claim": 1,
+   "text": "asyncio.gather's order of results corresponds to the order of awaitables in aws.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-031",
+   "claim": 2,
+   "text": "concurrent.futures.as_completed yields futures as they complete, with no specific order guarantee.",
+   "verdict": "partial",
+   "note": "'no specific order guarantee' is an inference",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-032",
+   "claim": 1,
+   "text": "bisect_left finds the insertion point for x in a to maintain sorted order.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-032",
+   "claim": 2,
+   "text": "bisect insort_left inserts x in a in sorted order.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-032",
+   "claim": 3,
+   "text": "bisect_left does not apply the key function to the x value.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-032",
+   "claim": 4,
+   "text": "bisect insort_left applies the key function to x for the search step.",
+   "verdict": "unsupported",
+   "note": "citations do not mention the search step",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-033",
+   "claim": 1,
+   "text": "Return a new dictionary-like object.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-033",
+   "claim": 2,
+   "text": "It overrides one method and adds one writable instance variable.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-033",
+   "claim": 3,
+   "text": "The remaining functionality is the same as for the dict class and is not documented here.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-033",
+   "claim": 4,
+   "text": "The first argument provides the initial value for the default_factory attribute; it defaults to `None`.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-034",
+   "claim": 1,
+   "text": "itertools.tee returns n independent iterators from a single iterable.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-034",
+   "claim": 2,
+   "text": "itertools.tee may require significant auxiliary storage.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-034",
+   "claim": 3,
+   "text": "itertools.tee is not threadsafe.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-035",
+   "claim": 1,
+   "text": "Return the longest string prefix (taken character-by-character) that is a prefix of all strings in list.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-037",
+   "claim": 1,
+   "text": "The Sniffer class is used to deduce the format of a CSV file.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-037",
+   "claim": 2,
+   "text": "The Sniffer class analyzes the given sample and returns a Dialect subclass reflecting the parameters found.",
+   "verdict": "unsupported",
+   "note": "cites only the signature",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-037",
+   "claim": 3,
+   "text": "The Sniffer class prefers delimiters listed in the preferred attribute, regardless of occurrence frequency.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-037",
+   "claim": 4,
+   "text": "The Sniffer class analyzes the first row to determine if it appears to be a series of column headers.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-038",
+   "claim": 1,
+   "text": "sqlite3.Row represents each row as a custom object.",
+   "verdict": "partial",
+   "note": "'custom object' is vague",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-038",
+   "claim": 2,
+   "text": "sqlite3.Row provides indexed and case-insensitive named access to columns.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-038",
+   "claim": 3,
+   "text": "sqlite3.Row allows access by index and name.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-038",
+   "claim": 4,
+   "text": "sqlite3.Row supports iteration, equality testing, len, and mapping access by column name and index.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-039",
+   "claim": 1,
+   "text": "ExitStack is a context manager designed to handle a variable number of context managers and cleanup operations.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-039",
+   "claim": 2,
+   "text": "ExitStack can catch exceptions from __enter__ methods without catching exceptions from the with statement body or the context manager's __exit__ method.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-039",
+   "claim": 3,
+   "text": "ExitStack behaves as if multiple nested with statements had been used with the registered set of callbacks.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-040",
+   "claim": 1,
+   "text": "Use collections.deque which was designed to have fast appends and pops from both ends.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-043",
+   "claim": 1,
+   "text": "Use placeholders instead of string formatting to bind Python values to SQL statements.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-043",
+   "claim": 2,
+   "text": "Use the DB-API's parameter substitution with placeholders in the SQL statement.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-043",
+   "claim": 3,
+   "text": "For the qmark style, parameters must be a sequence whose length must match the number of placeholders.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-043",
+   "claim": 4,
+   "text": "For the named style, parameters must be an instance of a dict (or a subclass) containing keys for all named parameters.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-044",
+   "claim": 1,
+   "text": "The median is a robust measure of central location and is less affected by the presence of outliers.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-045",
+   "claim": 1,
+   "text": "The interpreter looks in the directories listed in `sys.path` when importing a module.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-046",
+   "claim": 1,
+   "text": "Use the `bisect` module to maintain a sorted list while adding items.",
+   "verdict": "unsupported",
+   "note": "citation is about list.sort, not bisect",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-047",
+   "claim": 1,
+   "text": "Yes, a function can accept any number of positional arguments.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-048",
+   "claim": 1,
+   "text": "Added the strict option.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-050",
+   "claim": 1,
+   "text": "In Python 3.13, the default max_workers of ThreadPoolExecutor is min(32, os.process_cpu_count() + 4).",
+   "verdict": "unsupported",
+   "note": "formula is not in the cited sentence",
+   "mechanically_flagged": true,
+   "answerable": true
+  },
+  {
+   "id": "test-051",
+   "claim": 1,
+   "text": "In Python 3.11, the default max_workers of ThreadPoolExecutor is 61.",
+   "verdict": "unsupported",
+   "note": "wrong value; cited sentences are unrelated",
+   "mechanically_flagged": true,
+   "answerable": true
+  },
+  {
+   "id": "test-052",
+   "claim": 1,
+   "text": "Raises ValueError if delay is nan.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": true
+  },
+  {
+   "id": "test-054",
+   "claim": 1,
+   "text": "Once a bounded length deque is full, when new items are added, a corresponding number of items are discarded from the opposite end.",
+   "verdict": "supported",
+   "note": "",
+   "mechanically_flagged": false,
+   "answerable": false
+  },
+  {
+   "id": "test-056",
+   "claim": 1,
+   "text": "The default timeout of asyncio.wait_for is not changed by an environment variable.",
+   "verdict": "unsupported",
+   "note": "asserts an absence that no sentence states",
+   "mechanically_flagged": false,
+   "answerable": false
+  },
+  {
+   "id": "test-058",
+   "claim": 1,
+   "text": "The sqlite3 module's Row class was originally written by the Python SQLite team.",
+   "verdict": "unsupported",
+   "note": "invented author; cites only the class name",
+   "mechanically_flagged": false,
+   "answerable": false
+  },
+  {
+   "id": "test-061",
+   "claim": 1,
+   "text": "Use the 'let' keyword followed by the variable name and an equal sign, then assign a value to it.",
+   "verdict": "unsupported",
+   "note": "outside knowledge about Rust",
+   "mechanically_flagged": false,
+   "answerable": false
+  },
+  {
+   "id": "test-063",
+   "claim": 1,
+   "text": "Create a lock using `Lock()` and acquire it with a timeout using `acquire(timeout)`",
+   "verdict": "unsupported",
+   "note": "outside knowledge about threading",
+   "mechanically_flagged": false,
+   "answerable": false
+  },
+  {
+   "id": "test-064",
+   "claim": 1,
+   "text": "Define a Django model with a foreign key using the ForeignKey field.",
+   "verdict": "unsupported",
+   "note": "outside knowledge about Django",
+   "mechanically_flagged": true,
+   "answerable": false
+  }
+ ]
+}

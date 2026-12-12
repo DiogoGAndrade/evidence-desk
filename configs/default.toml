@@ -1,0 +1,43 @@
+# Settings used by the API and the evaluation scripts.
+[retrieval]
+strategy = "section"      # chunking strategy: "section" or "window"
+mode = "hybrid_rerank"    # "lexical", "dense", "hybrid" or "hybrid_rerank"
+top_k = 5
+candidates = 50           # depth of each ranked list before fusion
+rerank_candidates = 20
+rrf_k = 60
+
+[abstention]
+# Chosen on the tuning questions only. See reports/abstention_calibration.json.
+# Refuse unless the reranker rates one passage at least this highly. The similarity and
+# word-coverage thresholds are off: they did not add anything on the tuning questions.
+min_dense = 0.0
+min_coverage = 0.0
+min_rerank = 3.0
+
+[checks]
+# Refuse questions that assume a parameter or environment variable the documentation lacks.
+premises = true
+
+[generation]
+mode = "extractive"       # "extractive" or "llm"
+ollama_url = "http://127.0.0.1:11434"
+ollama_model = "phi3:latest"
+num_ctx = 4096
+num_predict = 320
+temperature = 0.0
+seed = 42
+timeout_seconds = 240
+# Unload after each answer: Ollama's runner otherwise keeps every past prompt in memory
+# (hundreds of MB each), which caused paging and timeouts on a 16 GB machine.
+keep_alive = 0
+context_passages = 4
+context_chars = 5200
+
+[limits]
+max_query_chars = 600
+
+[logging]
+enabled = true
+path = "logs/requests.jsonl"
+log_query_text = false
