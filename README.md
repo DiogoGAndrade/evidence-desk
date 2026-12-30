@@ -1,8 +1,20 @@
 # Evidence Desk
 
+[![CI](https://github.com/DiogoGAndrade/evidence-desk/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DiogoGAndrade/evidence-desk/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-5c5a54)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/python-3.11+-5c5a54)
+
 **Answers that quote the Python documentation, or say that they cannot.**
 
-**Live demo: <https://evidence-desk.dcsgandrade.workers.dev>**, a recorded-question explorer. It is a recording of this system's output, not a live backend, and it runs no model. See [docs/hosting.md](docs/hosting.md).
+**[Recorded demo](https://evidence-desk.dcsgandrade.workers.dev)** · [Case study](https://diogo-andrade-portfolio.dcsgandrade.workers.dev/projects/evidence-desk/) · [Full evaluation](reports/EVALUATION.md)
+
+| | |
+|---|---|
+| **Problem** | A question-answering system can sound right when its sources do not support the answer. |
+| **Solution** | Retrieve passages, check the question and the evidence, then quote the source or refuse with a reason. |
+| **Result** | Mean Recall@5 of 89.2% with hybrid retrieval and reranking, on 51 questions kept apart from tuning. In round 3, premise checks raised correct refusals from 21 to 28 of 30. |
+| **Data** | Real Python documentation. The questions and labels were written by an AI assistant and **not validated by a person**. |
+| **Demo** | A recording of 47 questions. It is not a live backend and runs no model ([details](docs/hosting.md)). |
 
 Evidence Desk is a local question-answering system over two pinned versions of the official Python
 documentation (3.11.18 and 3.13.18). For each question it retrieves passages, checks whether the
